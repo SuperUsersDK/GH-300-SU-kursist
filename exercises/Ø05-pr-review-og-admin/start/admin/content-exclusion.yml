@@ -1,0 +1,10 @@
+# Task: write the content exclusions for the divelog repository here.
+#
+# 1. Repository level (Settings -> Copilot -> Content exclusion in the divelog repo):
+#    - the file secrets.json wherever it is
+#    - everything in the data/ folder at the root of the repo
+#    - all .env files in any folder
+#
+# 2. Organization level (Organization settings -> Copilot -> Content exclusion):
+#    - all .env files in ALL repositories
+#    - everything under /legacy/ in the repository "dive-shop-backend"

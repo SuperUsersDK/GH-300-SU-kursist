@@ -1,0 +1,11 @@
+number,start,site,max_depth_m,duration_min,water_temp_c,buddy
+1,2026-06-14T09:30,"Tulamben, USAT Liberty",18.4,52,27,Ketut
+2,2026-06-14T14:10,"Tulamben, Drop-off",24.0,47,28,Ketut
+3,2026-06-15T08:05,"Amed, Jemeluk Bay",18.3,55,,
+4,2026-06-15T23:30,"Tulamben, USAT Liberty",12.0,50,26,Ketut
+5,2026-06-16T10:00,Shark's Cave,30.0,38,25,Maja
+6,2026-06-16T15:20,"Amed, Jemeluk Bay",14.8,61,28,Maja
+7,2026-08-02T10:15,Kronborg Wall,21.5,42,14,Jonas
+8,2026-08-02T13:40,Kronborg Wall,30.0,35,13,Jonas
+9,2026-08-03T09:00,Øresund Pipeline,17.2,48,15,
+10,2026-09-12T11:00,Hvide Sande Wreck,22.0,40,16,Jonas

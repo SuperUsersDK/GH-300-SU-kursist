@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.pptx binary
+# Den genererede præsentation (én stor fil): ingen diff i git
+slides/*.html -diff linguist-generated
