@@ -1,0 +1,10 @@
+# 1. Repository level (Settings -> Copilot -> Content exclusion in the divelog repo)
+- "secrets.json"
+- "/data/**"
+- "**/.env"
+
+# 2. Organization level (Organization settings -> Copilot -> Content exclusion)
+# "*":
+#   - "**/.env"
+# dive-shop-backend:
+#   - "/legacy/**"
