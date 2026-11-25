@@ -10,9 +10,8 @@
 | [Ø06](Ø06-proeveeksamen/README.md) | M6 | 1 af 1 | 25 min | Prøveeksamen |
 
 Alle øvelser (undtagen Ø06) foregår i det samme lille projekt, `sample-project/` – en dykkerlog i Python. Du bygger
-videre på det hele dagen. Hver øvelse har en `README.md` (opgaven), `start/` (filer, du henter ind i projektet),
-`løsning/` (referenceløsning med tests) og `løsning.md` (hvad et godt resultat er, og typiske fejl). Kig først i
-løsningen, når du er færdig – eller er gået i stå.
+videre på det hele dagen. Hver øvelse har en `README.md` (opgaven) og evt. `start/` (filer, du henter ind i
+projektet). Løsningerne – referencekode med tests og en beskrivelse af et godt resultat – får du efter kurset.
 
 ## Det skal du have
 
