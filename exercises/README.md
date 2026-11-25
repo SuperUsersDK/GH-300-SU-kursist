@@ -5,7 +5,7 @@
 | [Ø01](Ø01-foerste-forslag/README.md) | M1 | 1 af 1 | 20 min | Første forslag og fang fejlen |
 | [Ø02](Ø02-vag-til-praecis/README.md) | M2 | 1 af 1 | 25 min | Fra vag prompt til præcis |
 | [Ø03](Ø03-tests-legacy-sikkerhed/README.md) | M3 | 1 af 1 | 30 min | Tests, legacy-kode og sikkerhed |
-| [Ø04](Ø04-agent-mode-og-cli/README.md) | M4 | 1 af 1 | 35 min | Agent mode, instructions og Copilot CLI |
+| [Ø04](Ø04-agent-mode-og-cli/README.md) | M4 | 1 af 1 | 40 min | Agent mode, instructions og Copilot CLI |
 | [Ø05](Ø05-pr-review-og-admin/README.md) | M5 | 1 af 1 | 30 min | Pull request, review og administration |
 | [Ø06](Ø06-proeveeksamen/README.md) | M6 | 1 af 1 | 25 min | Prøveeksamen |
 
