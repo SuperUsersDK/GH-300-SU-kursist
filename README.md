@@ -11,5 +11,4 @@ git clone https://github.com/SuperUsersDK/GH-300-SU-kursist.git
 - [`exercises/`](exercises/README.md): øvelserne – start med opsætningen i `exercises/README.md`
 - [`sample-project/`](sample-project/): projektet, øvelserne bygger på
 - [`handouts/`](handouts/): snydeark og andet til dig
-  - [GH300-proeveeksamen](handouts/GH300-proeveeksamen.md)
   - [GH300-snydeark](handouts/GH300-snydeark.md)

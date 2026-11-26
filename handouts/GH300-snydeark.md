@@ -1,18 +1,12 @@
 # GH-300 snydeark – GitHub Copilot
 
-Gennemgået 2026-11-25. Copilot ændrer sig hurtigt – eksamen kan halte efter produktet. Lær begge navne, hvor de står.
+Gennemgået 2026-11-26. Copilot ændrer sig hurtigt – ældre guides bruger tit gamle navne. Lær begge, hvor de står.
 
-**Mine to svage domæner (fra prøveeksamen):** 1. ____________________ 2. ____________________
+## Mere at læse
 
-## Eksamen
-
-- 100 minutter, bestået ved 700 (skala 1–1000). Engelsk, spansk, portugisisk (Brasilien), koreansk og japansk.
-  Proctored online eller i testcenter via Pearson VUE.
-- Domæner (skills measured pr. 7. august 2026): Responsible AI 15–20 % · **Use Copilot features 25–30 %** · Data og
-  arkitektur 10–15 % · Prompt engineering 10–15 % · Produktivitet 10–15 % · Privacy, content exclusions og
-  safeguards 10–15 %.
-- Gratis practice assessment: <https://learn.microsoft.com/credentials/certifications/github-copilot/>
-- Study guide: <https://aka.ms/GH300-StudyGuide> · Eksamens-sandkasse: <https://aka.ms/examdemo>
+- Copilot docs: <https://docs.github.com/copilot>
+- Nyheder og ændringer: <https://github.blog/changelog/>
+- Copilot i VS Code: <https://code.visualstudio.com/docs/copilot/overview>
 - Learning paths: *GitHub Copilot Fundamentals Part 1 of 2* og *Part 2 of 2* på Microsoft Learn.
 
 ## I VS Code
@@ -60,7 +54,6 @@ Den gamle `gh copilot suggest/explain`-extension er udfaset (oktober 2025).
   opgaven, kan ikke godkende.
 - **Spaces:** samlet kontekst (repoer, filer, issues, noter), som Copilot svarer ud fra. Alle planer.
 - **PR-resumé:** Copilot-ikonet i PR-beskrivelsen.
-- **Spark:** udfaset i august 2026 – kan stadig stå i eksamens skills outline.
 
 ## Organisation og privacy
 

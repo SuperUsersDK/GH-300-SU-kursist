@@ -24,7 +24,7 @@
 - **`>=` i stedet for `>`** ved 30 dage – fanges af `test_exactly_30_days_is_not_inactive`.
 - **Testen til `copilot_events` skrives af Copilot med forkerte forventede tal.** Regn dem selv efter.
 
-## Til eksamen
+## Værd at huske
 
 Audit log: søg på `action:copilot`; hændelser som `copilot.cfb_seat_assignment_created`, `copilot.cfb_seat_cancelled`,
 `copilot.content_exclusion_changed`. Prompts og svar står **ikke** i audit loggen. REST API til licenser:

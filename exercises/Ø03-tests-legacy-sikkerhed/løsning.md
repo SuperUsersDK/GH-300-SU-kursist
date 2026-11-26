@@ -24,5 +24,5 @@
 
 ## Opsamling
 
-Eksamen spørger til: tests og kanttilfælde, modernisering af legacy-kode, sample data, sikkerheds- og
+Det vigtigste: tests og kanttilfælde, modernisering af legacy-kode, sample data, sikkerheds- og
 performanceforbedringer – og at du stadig selv skal validere. Copilot finder sjældent alt; testene er beviset.

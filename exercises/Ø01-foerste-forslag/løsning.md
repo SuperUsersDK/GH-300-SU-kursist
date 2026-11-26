@@ -30,5 +30,5 @@ navne og åbne filer – og at det var testene, ikke koden, der viste, om gætte
 
 ## Opsamling (plenum, 2 min)
 
-Spørg: Hvem fik et forslag, der var rigtigt første gang? Hvem fik et forkert? Pointen til eksamen: *validate AI
+Spørg: Hvem fik et forslag, der var rigtigt første gang? Hvem fik et forkert? Pointen: *validate AI
 output* – med tests, review og egen forståelse. Copilot er en "pair programmer", ikke en autopilot.
