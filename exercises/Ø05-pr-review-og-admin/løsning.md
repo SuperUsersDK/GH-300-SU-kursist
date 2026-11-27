@@ -4,8 +4,9 @@
 
 - **Review:** Copilot finder typisk de fleste problemer i `report.py`: hårdkodet token (`API_TOKEN`), mutable default
   (`sites=[]`), fil uden `with`/encoding, bare `except: pass`, `os.system` med strengsammensætning (command injection)
-  og `dives[0]` på en tom liste. Copilot afgiver altid et **Comment**-review – aldrig Approve eller Request changes –
-  og tæller ikke som en godkendelse.
+  og `dives[0]` på en tom liste. Med standardindstillingerne afgiver Copilot et **Comment**-review –
+  ikke Approve eller Request changes – og det tæller ikke som en godkendelse. Har en admin slået Copilot approvals
+  til (GA 28. oktober 2026), kan Copilot godkende, og godkendelsen tæller så med i de krævede godkendelser.
 - **Instructions:** med `python-review.instructions.md` (se `løsning/.github/instructions/`) bliver kommentarerne mere
   målrettede mod jeres regler. Code review læser instructions fra PR'ens **head-branch** – derfor skulle filen
   committes på samme branch.

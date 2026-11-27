@@ -47,7 +47,7 @@ Den gamle `gh copilot suggest/explain`-extension er udfaset (oktober 2025).
 
 ## GitHub.com
 
-- **Code review:** Reviewers → Copilot. Afgiver kun "Comment". Læser instructions fra PR'ens head-branch. Automatisk via
+- **Code review:** Reviewers → Copilot. Afgiver "Comment" som standard; kan godkende, hvis en admin slår Copilot approvals til. Læser instructions fra PR'ens head-branch. Automatisk via
   rulesets.
 - **Copilot in the cloud** (tidligere *coding agent*): tildel et issue til Copilot, Agents-fanen, `@copilot` i en PR
   eller `/delegate` fra CLI'en. Arbejder på `copilot/…`, åbner en PR. Workflows kræver godkendelse; den, der bad om
