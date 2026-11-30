@@ -12,7 +12,7 @@ REPETITIVE_LIMIT = timedelta(hours=6)
 def surface_interval(previous: Dive, following: Dive) -> timedelta:
     """Return the time on the surface between two dives.
 
-    The interval runs from the end of `previous` (start + duration) to the start of `following`.
+    The interval runs from the end of `previous` (`previous.end`) to the start of `following`.
     Raises ValueError if `following` starts before `previous` has ended.
     """
     if following.start < previous.end:

@@ -28,6 +28,11 @@ løsningen, når du er færdig – eller er gået i stå.
 Åbn mappen `sample-project/` i VS Code (**File → Open Folder**) – ikke hele kursusmappen. Så ser Copilot kun
 projektet og ikke løsningerne. Åbn en terminal i VS Code (**Ctrl+`**):
 
+> **Hvor læser jeg øvelserne?** Når du har åbnet `sample-project/`, ligger `exercises/` uden for Explorer, og denne
+> README forsvinder derfor. Læs øvelserne på GitHub i browseren ved siden af VS Code, eller åbn den ene øvelses
+> `README.md` som fil (**Ctrl+O**, derefter **Ctrl+Shift+V** for preview) – gør det, *efter* du har åbnet
+> `sample-project/` som mappe. Åbn ikke `løsning/` eller `løsning.md` i VS Code, før du er færdig.
+
 PowerShell (Windows):
 
 ```
