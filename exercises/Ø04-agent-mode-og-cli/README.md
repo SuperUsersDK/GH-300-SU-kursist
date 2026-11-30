@@ -44,6 +44,10 @@ fjerner `.example` fra navnet og tilpasser dem. Brug dem som udgangspunkt, eller
    ```
 
    Ret reglerne til, og slet kommentaren øverst i filen.
+
+   **Bemærk:** Kører du `python -m pytest` nu, finder den fejl: 5 tests i `tests/test_export.py` fejler, fordi
+   `export` ikke er lavet endnu (`NotImplementedError` og `invalid choice: 'export'`). Det er meningen – det er
+   opgaven i trin 2. De øvrige tests er grønne.
 2. **Agent mode (20 min).** Ny chat i **Agent**. Bed om: *Implement `divelog/export.py` and an `export` subcommand in
    `cli.py` so that `tests/test_export.py` passes. Do not change the tests.* Følg med: hvilke filer læser og ændrer
    den? Hvilke kommandoer vil den køre – godkend dem bevidst. Review diff'en, før du beholder ændringerne
@@ -96,4 +100,3 @@ fjerner `.example` fra navnet og tilpasser dem. Brug dem som udgangspunkt, eller
 
 - Kør en enkelt opgave uden interaktion: `copilot -p "List the functions in divelog/stats.py without tests" --allow-tool 'shell(python)'`.
 - Se dine MCP-servere i CLI'en med `/mcp`. Bed GitHub MCP-serveren om at liste dine åbne issues.
-- Tilføj et `--site`-filter til `export` med en prompt-fil (`.github/prompts/add-cli-option.prompt.md`).

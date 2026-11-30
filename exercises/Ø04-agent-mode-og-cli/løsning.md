@@ -2,10 +2,9 @@
 
 ## Et godt resultat
 
-- `.github/copilot-instructions.md`, `.github/agents/test-reviewer.agent.md` (og evt.
-  `.github/prompts/add-cli-option.prompt.md`) som i `løsning/.github/`.
+- `.github/copilot-instructions.md` og `.github/agents/test-reviewer.agent.md` som i `løsning/.github/`.
 - `divelog/export.py` og `export`-kommandoen i `divelog/cli.py` som i `løsning/divelog/`. `tests/test_export.py` er
-  grøn (løsningen har en ekstra test til `--site`).
+  grøn.
 - `scripts/split_by_year.py` med en test, som i `løsning/scripts/` og `løsning/tests/test_split_by_year.py`.
 - Deltageren kan forklare værktøjsvalget: inline til det, du selv skriver; Ask til at forstå; Agent til opgaver over
   flere filer med test-kørsel; CLI til terminalarbejde, scripts og lange sessioner; cloud til asynkrone opgaver, der
