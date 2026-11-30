@@ -1,0 +1,18 @@
+# Example of the format only - fill in admin/content-exclusion.yml for the divelog task with YOUR own paths.
+# This file is not read by anything; it just shows how the two levels look.
+#
+# Repository level (Settings -> Copilot -> Content exclusion in a repo): a list of paths.
+#   - a plain name ("notes.txt") matches that file in any folder
+#   - a path that starts with "/" is counted from the root of the repo ("/build/**" = everything in build/)
+#   - "**" matches any number of folders ("**/.npmrc" = every .npmrc, wherever it is)
+- "/config/local.json"
+- "/build/**"
+- "**/.npmrc"
+
+# Organization level (Organization settings -> Copilot -> Content exclusion): a mapping from repository to a list
+# of paths. "*" means all repositories. Both entries below are commented out because they sit in the same file
+# as the repository list above, which is a list - in a real organization setting they are the whole file.
+# "*":
+#   - "**/.npmrc"
+# my-other-repo:
+#   - "/vendor/**"

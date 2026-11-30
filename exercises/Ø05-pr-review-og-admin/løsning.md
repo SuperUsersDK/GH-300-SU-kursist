@@ -21,6 +21,8 @@
 - **Ingen Copilot under Reviewers:** planen har ikke code review (Free har kun "Review selection" i VS Code), eller
   org-politikken er slået fra.
 - **Instructions committet på `main`** i stedet for PR-branchen – det nye review bruger dem ikke.
+- **Eksemplet er ikke kopieret og omdøbt:** `examples/python-review.instructions.example.md` læses ikke af Copilot.
+  Det skal ligge som `.github/instructions/python-review.instructions.md` – og kommentaren øverst skal slettes.
 - **`"data/**"` i stedet for `"/data/**"`** – uden `/` rammer reglen også `tests/data/` og alle andre `data`-mapper.
 - **`>=` i stedet for `>`** ved 30 dage – fanges af `test_exactly_30_days_is_not_inactive`.
 - **Testen til `copilot_events` skrives af Copilot med forkerte forventede tal.** Regn dem selv efter.
