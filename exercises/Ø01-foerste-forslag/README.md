@@ -8,6 +8,11 @@ lavet, og `python -m pytest` er grøn i `sample-project/`.
 Du får Copilot til at skrive kode ud fra en docstring – og oplever, hvorfor svaret skal valideres. Testene er dit
 sikkerhedsnet: et forslag, der ser rigtigt ud, er ikke nødvendigvis rigtigt.
 
+En del af læringen er, at inline-forslag (ghost text) nogle gange sparer dig for tid, men også ofte tager fejl. Det
+sker, fordi de er bygget til at være hurtige: modellen gætter, hvad der sandsynligvis kommer næste gang, ud fra den
+fil, du står i, og nogle åbne faner. Den kører ikke koden, slår ikke typer op og tjekker ikke, at et felt findes –
+den producerer tekst, der *ligner* kode, der passer. Derfor er det dit ansvar at validere, hvad du accepterer.
+
 ## Opgave
 
 Hent øvelsens startfiler ind i projektet (fra `sample-project/`, med dit venv aktiveret):
@@ -25,9 +30,11 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
    `surface_interval`, og stå på den tomme linje. Vent på det grå forslag (ghost text).
    - **Tab** accepterer, **Esc** afviser, **Ctrl+→** accepterer ét ord ad gangen.
    - Hold musen over forslaget for at se alternativer (eller **Alt+]** / **Alt+[**).
-3. **Validér.** Kør `python -m pytest tests/test_intervals.py`. Er noget rødt? Læs testen, der fejler – hvad har
-   forslaget misforstået? (Typisk: starttid i stedet for sluttid, `.seconds` i stedet for hele `timedelta`, eller `>`
-   i stedet for `>=`.) Ret det – selv eller med Copilot – til alt er grønt.
+3. **Validér.** Kør `python -m pytest tests/test_intervals.py`. Er noget rødt? Læs fejlmeddelelsen og testen, der
+   fejler – hvad har forslaget misforstået? (Typisk: et felt, der ikke findes – Copilot gætter `previous.duration`,
+   men `Dive` har `duration_min` og egenskaben `end` – eller starttid i stedet for sluttid, `.seconds` i stedet for
+   hele `timedelta`, eller `>` i stedet for `>=`.) Åbn `divelog/models.py` og se, hvad `Dive` rent faktisk indeholder.
+   Ret det – selv eller med Copilot – til alt er grønt.
 4. **Gør det samme for `is_repetitive_dive`.** Skriv denne gang selv starten af linjen (`return `), og se, hvordan
    forslaget ændrer sig.
 5. **Ansvarlig brug.** Svar for dig selv (vi samler op i plenum): Hvilken af fejlene ville en kodegennemgang have
@@ -36,7 +43,8 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
 ## Når du er færdig
 
 `python -m pytest` er grøn i hele `sample-project/` – også de 7 tests i `tests/test_intervals.py` – og du kan
-forklare mindst én ting, Copilot gjorde forkert (eller kunne have gjort forkert), og hvordan testene afslørede det.
+forklare mindst én ting, Copilot gjorde forkert (eller kunne have gjort forkert), hvordan testene afslørede det, og
+hvorfor inline-forslag både kan hjælpe og tage fejl.
 
 ## Hvis du har ekstra tid
 
