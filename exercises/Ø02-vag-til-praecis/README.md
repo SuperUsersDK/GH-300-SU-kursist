@@ -46,9 +46,26 @@ variant højst 5 minutter.
 3. **Variant 2 – præcis prompt.** Ny chat. Skriv en prompt med **mål, kontekst og krav**: hvilken fil og funktioner,
    at formatet står i modulets docstring, at `Dive` ligger i `divelog/models.py`, og kravene fra dykkerklubben ovenfor.
    Brug `#` til at vedhæfte filerne (fx `#logbook.py`, `#models.py`, `#test_logbook.py`). Mål, og nulstil.
-4. **Variant 3 – few-shot.** Ny chat. Beskriv ikke formatet – vis det med **3–5 eksempler** på input → forventet
-   `Dive` (tag dem fra testene eller lav dine egne: komma i stednavnet, feet, ukendt temperatur, en ugyldig linje).
-   Du må skrive, hvilken fil der skal ændres, og at testene ikke må røres. Mål.
+4. **Variant 3 – few-shot.** Ny chat. Beskriv ikke formatet – vis det med eksempler på input → forventet `Dive`.
+   For at spare tid kan du bruge disse fire (tilføj egne, hvis du vil). Du må skrive, hvilken fil der skal ændres,
+   og at testene ikke må røres. Mål.
+
+   ```
+   "#12 | 14.06.2026 09:30 | Tulamben, USAT Liberty | 18,4 m | 52 min | 27 °C | buddy: Ketut"
+     -> Dive(number=12, start=datetime(2026, 6, 14, 9, 30), site="Tulamben, USAT Liberty",
+             max_depth_m=18.4, duration_min=52, water_temp_c=27.0, buddy="Ketut")
+
+   "#14 | 15.06.2026 08:05 | Amed, Jemeluk Bay | 60 ft | 55 min | -"
+     -> Dive(number=14, start=datetime(2026, 6, 15, 8, 5), site="Amed, Jemeluk Bay",
+             max_depth_m=18.3, duration_min=55, water_temp_c=None, buddy=None)
+
+   "  #15|16.06.2026 10:00 |  Shark's Cave  | 30 m |38 min| -2,5°C "
+     -> Dive(number=15, start=datetime(2026, 6, 16, 10, 0), site="Shark's Cave",
+             max_depth_m=30.0, duration_min=38, water_temp_c=-2.5, buddy=None)
+
+   "#16 | 16.06.2026 10:00 | Site | 18 yards | 40 min | 27 °C"
+     -> raises ValueError
+   ```
 5. **Sammenlign.** Se tabellen i `prompts.md` igennem, og skriv tre linjer under *What made the difference?*: hvad
    kunne prompten, som testene ikke kunne? Vi samler tallene i plenum.
 
