@@ -96,5 +96,5 @@ variant (`python -m pytest`).
 ## Hvis du har ekstra tid
 
 - Kør din bedste prompt igen i en ny chat. Får du det samme resultat? (Copilots svar er ikke deterministiske.)
-- Bed Copilot om at skrive 3 nye tests til kanttilfælde, du ikke har set endnu (`#` uden tal? tomt stednavn?), og
+- Bed Copilot om at skrive 3 nye tests til edge cases, du ikke har set endnu (`#` uden tal? tomt stednavn?), og
   vurdér, om de er rigtige.

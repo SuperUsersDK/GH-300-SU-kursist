@@ -50,5 +50,5 @@ hvorfor inline-forslag både kan hjælpe og tage fejl.
 
 - Slå **Next Edit Suggestions** til (Settings → søg på *next edit*), omdøb parameteren `previous` til `earlier`, og se,
   om Copilot foreslår de næste rettelser i filen.
-- Bed Copilot Chat om at forklare `surface_interval` for en ny kollega – og om at finde et kanttilfælde, testene ikke
+- Bed Copilot Chat om at forklare `surface_interval` for en ny kollega – og om at finde en edge case, testene ikke
   dækker (tidszoner? sommertid?).

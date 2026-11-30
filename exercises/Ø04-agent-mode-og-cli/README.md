@@ -27,7 +27,7 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
    den? Hvilke kommandoer vil den køre – godkend dem bevidst. Review diff'en, før du beholder ændringerne
    (**Keep**/**Undo**). Prøv `python -m divelog export data/dives.csv --format csv`.
 3. **En custom agent (10 min).** Opret `.github/agents/test-reviewer.agent.md` med en `description` og instruktioner:
-   den må kun læse og skal pege på kanttilfælde, testene mangler – ikke rette noget. Vælg den i agent-vælgeren, og
+   den må kun læse og skal pege på edge cases, testene mangler – ikke rette noget. Vælg den i agent-vælgeren, og
    kør den på `tests/test_export.py`. Bed bagefter din almindelige agent om at bruge den som *subagent* til at
    reviewe testene.
 4. **Installér Copilot CLI (5 min, hvis du ikke har den).**

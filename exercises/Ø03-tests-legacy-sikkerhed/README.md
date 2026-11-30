@@ -4,7 +4,7 @@
 
 ## Formål
 
-Du bruger Copilot til tre hverdagsopgaver: skrive tests med kanttilfælde, modernisere legacy-kode uden at ændre
+Du bruger Copilot til tre hverdagsopgaver: skrive tests med edge cases, modernisere legacy-kode uden at ændre
 adfærden og finde og rette et sikkerhedshul.
 
 ## Opgave
@@ -18,7 +18,7 @@ python ../exercises/hent_start.py Ø03
 Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver ikke overskrevet.
 
 1. **Tests til `stats.py` (13 min).** Markér funktionerne i `divelog/stats.py`, og bed Copilot (Agent eller Ask) om
-   pytest-tests i `tests/test_stats.py`. Bed specifikt om **kanttilfælde ud fra docstrings** (tom liste, ét dyk, lige
+   pytest-tests i `tests/test_stats.py`. Bed specifikt om **edge cases ud fra docstrings** (tom liste, ét dyk, lige
    dybde) og **præcise assertions** (hele resultatet, ikke bare `is not None`). Kør testene. Mindst én skal fejle – det
    er en fejl i *koden*, ikke i testen. Find den, og ret `stats.py`.
 2. **Karakteriseringstests (7 min).** `divelog/legacy_units.py` er gammel og "virker". Bed Copilot om tests, der
