@@ -48,7 +48,7 @@ python -m pytest
 
 Alle tests skal være grønne, før du starter. Vælg `.venv` som Python-fortolker i VS Code, hvis den spørger.
 
-## Hent en øvelses startfiler
+## Hent øvelses startfiler
 
 Fra `sample-project/`, med venv aktiveret:
 
