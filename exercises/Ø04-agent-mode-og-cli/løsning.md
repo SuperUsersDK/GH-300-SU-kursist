@@ -16,7 +16,11 @@
 - **Agenten ændrer testene** – står det i instructions ("never change an existing test"), sker det sjældnere.
   Review altid diff'en.
 - **Instructions-filen bruges ikke**: forkert sti (skal ligge i `.github/` i den åbne mappe – åbn `sample-project/`,
-  ikke kursusmappen), eller brug af instructions-filer er slået fra i indstillingerne.
+  ikke kursusmappen, og læg filen i `sample-project/.github/`), eller brug af instructions-filer er slået fra i
+  indstillingerne.
+- **Eksemplet er ikke kopieret og omdøbt**: `examples/copilot-instructions.example.md` og
+  `examples/test-reviewer.agent.example.md` læses ikke af Copilot. De skal kopieres til `.github/` og have `.example`
+  fjernet fra navnet.
 - **Custom agent dukker ikke op**: filen skal hedde `*.agent.md` og ligge i `.github/agents/`. Genindlæs vinduet.
 - **`json.dumps` uden `ensure_ascii=False`** – "Øresund" bliver til `Øresund`. Testen fanger det.
 - **CSV-runden fejler**, fordi `None` skrives som `"None"` i stedet for en tom celle.
