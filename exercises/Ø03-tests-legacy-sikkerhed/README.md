@@ -19,8 +19,8 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
 
 1. **Tests til `stats.py` (13 min).** Markér funktionerne i `divelog/stats.py`, og bed Copilot (Agent eller Ask) om
    pytest-tests i `tests/test_stats.py`. Bed specifikt om **edge cases ud fra docstrings** (tom liste, ét dyk, lige
-   dybde) og **præcise assertions** (hele resultatet, ikke bare `is not None`). Kør testene. Mindst én skal fejle – det
-   er en fejl i *koden*, ikke i testen. Find den, og ret `stats.py`.
+   dybde) og **præcise assertions** (hele resultatet, ikke bare `is not None`). Kør testene. Der er en fejl i *koden*,
+   ikke i testen. Hvis den ikke allerede er rettet, så find den og ret `stats.py`.
 2. **Karakteriseringstests (7 min).** `divelog/legacy_units.py` er gammel og "virker". Bed Copilot om tests, der
    fastlåser det, koden gør **i dag** (`tests/test_legacy_units.py`) – også det mærkelige (`conv(10, 9)` giver
    `None`). De skal være grønne mod den gamle kode, før du ændrer noget.
@@ -34,7 +34,7 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
 ## Når du er færdig
 
 `python -m pytest` er helt grøn: dine egne `test_stats.py` og `test_legacy_units.py`, de udleverede `test_units.py`
-og `test_storage_security.py`. Du kan sige, hvilke to fejl dine tests fandt i `stats.py`, og hvorfor en f-string i SQL
+og `test_storage_security.py`. Du kan sige, hvilke fejl dine tests fandt i `stats.py`, og hvorfor en f-string i SQL
 er farlig.
 
 ## Hvis du har ekstra tid
