@@ -48,14 +48,21 @@ def parse_logbook_line(line: str) -> Dive:
 
     if not number_text.startswith("#") or not number_text[1:].isdigit():
         raise ValueError(f"invalid number: {number_text!r}")
-    start = datetime.strptime(start_text, "%d.%m.%Y %H:%M")
+    try:
+        start = datetime.strptime(start_text, "%d.%m.%Y %H:%M")
+    except ValueError:
+        raise ValueError(f"invalid start: {start_text!r}") from None
 
     depth = _match(_DEPTH, depth_text, "depth")
     depth_m = _number(depth.group(1))
+    if depth_m <= 0:
+        raise ValueError(f"invalid depth: {depth_text!r}")
     if depth.group(2) == "ft":
         depth_m = round(depth_m / FEET_PER_METRE, 1)
 
     duration = int(_match(_DURATION, duration_text, "duration").group(1))
+    if duration <= 0:
+        raise ValueError(f"invalid duration: {duration_text!r}")
     temperature = None if temp_text == "-" else _number(_match(_TEMPERATURE, temp_text, "temperature").group(1))
 
     buddy = None

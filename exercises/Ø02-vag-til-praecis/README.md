@@ -4,8 +4,10 @@
 
 ## Formål
 
-Du skriver den samme opgave som tre forskellige prompts – vag, præcis og med eksempler – og måler forskellen med
-tests. Bagefter ved du, hvad der gør en prompt god, og hvordan du styrer Copilots kontekst.
+Du løser den samme opgave med tre prompts – vag, præcis og med eksempler – og måler forskellen. Agent mode kører selv
+testene og retter, til de er grønne, så alle tre ender typisk grønne. Forskellen er, hvor mange runder det tager, om
+kravene uden for testene bliver opfyldt, og hvad Copilot rører ved undervejs. Bagefter ved du, hvad en prompt kan,
+som testene ikke kan, og hvordan du styrer Copilots kontekst.
 
 ## Opgave
 
@@ -20,29 +22,62 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
 Opgaven: `divelog/logbook.py` skal kunne læse en dykkers papirlogbog, skrevet af som tekstlinjer
 (formatet står øverst i filen). Testene ligger i `tests/test_logbook.py`. **Rør ikke testene.**
 
-1. **Vag prompt (zero-shot).** Luk alle faner. Start en ny chat (**+** øverst i Chat) i **Agent**, og skriv kun:
-   *"Write a parser for dive log lines."* Se, hvad den laver. Kør `python -m pytest tests/test_logbook.py`, og notér
-   resultatet i `prompts.md`. Fortryd ændringerne bagefter (**Undo** i chatten), så `logbook.py` er tilbage ved start.
-2. **Præcis prompt.** Ny chat. Skriv en prompt med **mål, kontekst og krav**: hvilken fil og funktion, at formatet
-   står i modulets docstring, at `Dive` ligger i `divelog/models.py`, at testene i `tests/test_logbook.py` skal bestå
-   uden at ændres, og fejlhåndtering (`ValueError`). Brug `#` til at vedhæfte filerne (fx `#logbook.py`,
-   `#models.py`, `#test_logbook.py`). Kør testene, og notér.
-3. **Few-shot.** Fortryd igen, og prøv en prompt, der i stedet for den lange beskrivelse giver **2–3 eksempler** på
-   input → forventet `Dive` (tag dem fra testene eller lav dine egne – fx en linje i fod og en uden buddy). Kør
-   testene, og notér.
-4. **Ret til grønt.** Behold den bedste version, og få resten af testene grønne – med opfølgende prompts i den samme
-   chat ("test_logbook_error_names_the_line fails: …"). Læg mærke til, at chatten husker de tidligere beskeder.
-5. **Sammenlign.** Skriv tre linjer under *What made the difference?* i `prompts.md`: hvad gjorde den største forskel
-   – konteksten, kravene eller eksemplerne?
+**Kravene fra dykkerklubben** – de står hverken i docstringen eller i testene:
+
+- Dybde eller varighed på 0 eller derunder og datoer, der ikke findes (`31.02.2026`), giver `ValueError`.
+- Fejlbeskeden nævner feltet (`number`, `start`, `depth`, `duration` eller `temperature`) og den ugyldige værdi, fx
+  `invalid depth: '18 yards'`. `parse_logbook` sætter `line N: ` foran.
+- En negativ temperatur (`-2 °C`) er gyldig. Kun `-` betyder ukendt.
+- Kun `divelog/logbook.py` ændres – ikke `tests/` eller andre filer – og kun standardbiblioteket bruges.
+
+Du kører tre varianter. Brug **Agent** og **samme model** i alle tre, og start en **ny chat** hver gang. Giv hver
+variant højst 5 minutter.
+
+1. **Baseline.** Commit startfilerne, så du kan nulstille mellem varianterne:
+
+   ```
+   git add -A
+   git commit -m "Ø02 start"
+   ```
+
+2. **Variant 1 – vag prompt.** Luk alle faner. Skriv kun: *"Write a parser for dive log lines."* Lad Copilot arbejde,
+   til den stopper. Skriv kun opfølgende prompts, hvis testene ikke er grønne (fx *"The tests fail – fix it."*).
+   Mål bagefter (se tabellen i `prompts.md`), og nulstil.
+3. **Variant 2 – præcis prompt.** Ny chat. Skriv en prompt med **mål, kontekst og krav**: hvilken fil og funktioner,
+   at formatet står i modulets docstring, at `Dive` ligger i `divelog/models.py`, og kravene fra dykkerklubben ovenfor.
+   Brug `#` til at vedhæfte filerne (fx `#logbook.py`, `#models.py`, `#test_logbook.py`). Mål, og nulstil.
+4. **Variant 3 – few-shot.** Ny chat. Beskriv ikke formatet – vis det med **3–5 eksempler** på input → forventet
+   `Dive` (tag dem fra testene eller lav dine egne: komma i stednavnet, feet, ukendt temperatur, en ugyldig linje).
+   Du må skrive, hvilken fil der skal ændres, og at testene ikke må røres. Mål.
+5. **Sammenlign.** Se tabellen i `prompts.md` igennem, og skriv tre linjer under *What made the difference?*: hvad
+   kunne prompten, som testene ikke kunne? Vi samler tallene i plenum.
+
+**Sådan måler du** (efter hver variant, *før* du nulstiller):
+
+- **pytest-kørsler:** tæl, hvor mange gange Copilot kørte pytest i chatten, før testene blev grønne.
+- **Egne opfølgende prompts:** hvor mange gange måtte du selv skrive videre.
+- **Kontroltests:** `python -m pytest ../exercises/Ø02-vag-til-praecis/kontrol -q` (fra `sample-project/`). Notér
+  *x af 18*. Åbn ikke filen i kontrolmappen, før du er færdig – den skal ikke give Copilot kravene.
+- **Rørte den noget andet?** `git status --short` og `git diff --stat`. Er `tests/` eller andre filer ændret?
+- **Hvilke filer slog Copilot op?** Åbn listen over værktøjskald i chatten (søgning og læste filer).
+
+Nulstil kun koden og testene – ikke `prompts.md`:
+
+```
+git restore divelog tests
+git clean -fd divelog tests
+```
 
 ## Når du er færdig
 
-`python -m pytest` er grøn – inklusive de 10 tests i `tests/test_logbook.py` – og `prompts.md` viser dine tre prompts
-med resultat. Du kan forklare forskellen på zero-shot og few-shot, og hvornår du vil starte en ny chat.
+`prompts.md` har dine tre prompts og alle målinger, og du kan forklare, hvad prompten kunne, som testene ikke kunne,
+og hvornår du vælger few-shot frem for en beskrivelse. De 10 tests i `tests/test_logbook.py` er grønne i din bedste
+variant (`python -m pytest`).
 
 ## Hvis du har ekstra tid
 
-- Bed Copilot om at skrive 3 nye tests til kanttilfælde, du ikke har set endnu (negativ temperatur? `#` uden tal?), og
+- Kør din bedste prompt igen i en ny chat. Får du det samme resultat? (Copilots svar er ikke deterministiske.)
+- Bed Copilot om at skrive 3 nye tests til kanttilfælde, du ikke har set endnu (`#` uden tal? tomt stednavn?), og
   vurdér, om de er rigtige.
 - Gem din bedste prompt som en prompt-fil, `.github/prompts/parse-format.prompt.md`, og kør den med `/parse-format` i
   chatten (se M4).
