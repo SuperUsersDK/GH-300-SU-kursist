@@ -69,7 +69,9 @@ variant højst 5 minutter.
 5. **Sammenlign.** Se tabellen i `prompts.md` igennem, og skriv tre linjer under *What made the difference?*: hvad
    kunne prompten, som testene ikke kunne? Vi samler tallene i plenum.
 
-**Sådan måler du** (efter hver variant, *før* du nulstiller):
+**Sådan måler du.** Efter hver variant – *før* du nulstiller – opdaterer du `prompts.md` i `sample-project/`: skriv den
+prompt, du brugte, under variantens overskrift, og udfyld variantens kolonne i tabellen *Measurements* med
+målingerne herunder. Så har du alt samlet til sammenligningen og til plenum.
 
 - **pytest-kørsler:** tæl, hvor mange gange Copilot kørte pytest i chatten, før testene blev grønne.
 - **Egne opfølgende prompts:** hvor mange gange måtte du selv skrive videre.
@@ -96,5 +98,3 @@ variant (`python -m pytest`).
 - Kør din bedste prompt igen i en ny chat. Får du det samme resultat? (Copilots svar er ikke deterministiske.)
 - Bed Copilot om at skrive 3 nye tests til kanttilfælde, du ikke har set endnu (`#` uden tal? tomt stednavn?), og
   vurdér, om de er rigtige.
-- Gem din bedste prompt som en prompt-fil, `.github/prompts/parse-format.prompt.md`, og kør den med `/parse-format` i
-  chatten (se M4).
