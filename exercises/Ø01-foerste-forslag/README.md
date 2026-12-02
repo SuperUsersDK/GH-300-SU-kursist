@@ -29,7 +29,7 @@ Scriptet kopierer kun filer, der ikke findes i forvejen – dit arbejde bliver i
 2. **Inline-forslag fra en docstring.** Åbn `divelog/intervals.py`. Slet `raise NotImplementedError` og TODO-linjen i
    `surface_interval`, og stå på den tomme linje. Vent på det grå forslag (ghost text).
    - **Tab** accepterer, **Esc** afviser, **Ctrl+→** accepterer ét ord ad gangen.
-   - Hold musen over forslaget for at se alternativer (eller **Alt+]** / **Alt+[**).
+   - Hold musen over forslaget for at se alternativer (eller **F1** → *Show Next Inline Suggestion*; genvejen Alt+] kan ikke tastes på dansk tastatur).
 3. **Validér.** Kør `python -m pytest tests/test_intervals.py`. Er noget rødt? Læs fejlmeddelelsen og testen, der
    fejler – hvad har forslaget misforstået? (Typisk: et felt, der ikke findes – Copilot gætter `previous.duration`,
    men `Dive` har `duration_min` og egenskaben `end` – eller starttid i stedet for sluttid, `.seconds` i stedet for

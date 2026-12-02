@@ -32,7 +32,7 @@ navne og åbne filer – og at det var testene, ikke koden, der viste, om gætte
 - **Ingen `ValueError` ved overlap** – forslaget returnerer en negativ `timedelta`. Fanges af
   `test_overlapping_dives_raise`.
 - **Intet forslag kommer:** Copilot er ikke logget ind, filen er udelukket (content exclusion – kun org-planer), eller
-  inline-forslag er slået fra for Python. Tjek statusikonet, og prøv **Alt+\\** for at bede om et forslag.
+  inline-forslag er slået fra for Python. Tjek statusikonet, og prøv **F1** → *Trigger Inline Suggestion* for at bede om et forslag.
 
 ## Opsamling (plenum, 2 min)
 

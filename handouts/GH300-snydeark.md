@@ -2,6 +2,10 @@
 
 Gennemgået 2026-11-26. Copilot ændrer sig hurtigt – ældre guides bruger tit gamle navne. Lær begge, hvor de står.
 
+Tastaturgenveje i guides er ofte skrevet til amerikansk tastatur. Tegn som `[`, `]` og `\` kræver **AltGr** på dansk
+tastatur (`[` = AltGr+8, `]` = AltGr+9, `\` = AltGr+<), og AltGr tæller som Ctrl+Alt i Windows – så
+genveje som Alt+] og Alt+\ kan ikke tastes. Brug værktøjslinjen eller **F1** (kommandopaletten) i stedet.
+
 ## Mere at læse
 
 - Copilot docs: <https://docs.github.com/copilot>
@@ -14,8 +18,9 @@ Gennemgået 2026-11-26. Copilot ændrer sig hurtigt – ældre guides bruger tit
 | Gør | Sådan |
 |---|---|
 | Accepter / afvis forslag | **Tab** / **Esc** – ét ord: **Ctrl+→** |
-| Næste / forrige alternativ | **Alt+]** / **Alt+[** |
-| Bed om et forslag | **Alt+\\** |
+| Næste / forrige alternativ | Hold musen over forslaget og brug pilene i værktøjslinjen – eller **F1** → *Show Next / Previous Inline Suggestion* |
+| Bed om et forslag | **F1** → *Trigger Inline Suggestion* |
+| Egen genvej (dansk tastatur) | **Ctrl+K Ctrl+S** → søg `inlineSuggest` → vælg selv tasterne |
 | Åbn Chat | **Ctrl+Alt+I** (macOS **⌃⌘I**) |
 | Vælg agent | **Ask** (spørg), **Plan** (plan uden ændringer), **Agent** (ændrer filer, kører kommandoer) |
 | Vedhæft kontekst | `#` + fil eller symbol, `#codebase`, `#fetch` (web) |
